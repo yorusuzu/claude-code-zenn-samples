@@ -1,0 +1,13 @@
+finding_id,slug,initial_judgment,quotable,kind_a,secondary_a,kind_b,secondary_b,agree
+X01,article-a,条件付き合格,引用可,K1,,K1,,yes
+X02,article-a,条件付き合格,引用可,K1,K4,K1,,yes
+X03,article-a,条件付き合格,引用不可,K2,,K2,K3,yes
+X04,article-b,条件付き合格,引用可,K1,,K1,,yes
+X05,article-b,条件付き合格,言い換えのみ,K2,K4,K2,K4,yes
+X06,article-b,条件付き合格,引用可,K4,,K3,K4,no
+X07,article-b,条件付き合格,引用可,K9,,K9,,yes
+X08,article-c,不合格,引用可,K2,,K2,,yes
+X09,article-c,不合格,引用可,K6,K1,K1,K6,no
+X10,article-c,不合格,引用可,K0,,K1,,no
+X11,article-d,条件付き合格,引用可,K3,,K4,,no
+X12,article-d,条件付き合格,引用可,K5,,K5,,yes

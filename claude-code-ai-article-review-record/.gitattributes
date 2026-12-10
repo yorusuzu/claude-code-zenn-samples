@@ -1,0 +1,3 @@
+RULES.md text eol=lf
+RULES.sha256 text eol=lf
+*.csv text eol=lf

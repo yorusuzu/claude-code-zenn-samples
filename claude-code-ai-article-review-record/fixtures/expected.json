@@ -1,0 +1,26 @@
+{
+  "note": "sample.csv を目で数えて書いた期待値（--exclude-slugs article-d --read-slugs article-a）。A・B は [件数, 本数]、agreed は [件数, 本数, 引用可と言い換えのみの件数]。書いていない種類は 0。kappa は [分子, 分母]",
+  "all": {
+    "count": 12, "articles": 4, "agree": 8, "minAgree": 10, "maxOther": 1, "kappa": [68, 116],
+    "A": { "K1": [3, 2], "K2": [3, 3], "K3": [1, 1], "K4": [1, 1], "K5": [1, 1], "K6": [1, 1], "K9": [1, 1], "K0": [1, 1] },
+    "B": { "K1": [5, 3], "K2": [3, 3], "K3": [1, 1], "K4": [1, 1], "K5": [1, 1], "K9": [1, 1] },
+    "agreed": { "K1": [3, 2, 3], "K2": [3, 3, 2], "K5": [1, 1, 1], "K9": [1, 1, 1] },
+    "otherA": 2, "otherB": 1,
+    "pairs": { "K0-K1": ["X10"], "K1-K6": ["X09"], "K3-K4": ["X06", "X11"] },
+    "secondary": { "a": 3, "b": 4, "both": 2, "either": 5 },
+    "read": { "count": 3, "articles": 1, "agree": 3, "kappa": [4, 4] },
+    "unread": { "count": 9, "articles": 3, "agree": 5, "kappa": [34, 70] }
+  },
+  "excluded": {
+    "count": 10, "articles": 3, "agree": 7, "minAgree": 8, "maxOther": 1, "kappa": [45, 75],
+    "A": { "K1": [3, 2], "K2": [3, 3], "K4": [1, 1], "K6": [1, 1], "K9": [1, 1], "K0": [1, 1] },
+    "B": { "K1": [5, 3], "K2": [3, 3], "K3": [1, 1], "K9": [1, 1] },
+    "agreed": { "K1": [3, 2, 3], "K2": [3, 3, 2], "K9": [1, 1, 1] },
+    "otherA": 2, "otherB": 1,
+    "pairs": { "K0-K1": ["X10"], "K1-K6": ["X09"], "K3-K4": ["X06"] },
+    "secondary": { "a": 3, "b": 4, "both": 2, "either": 5 },
+    "read": { "count": 3, "articles": 1, "agree": 3, "kappa": [4, 4] },
+    "unread": { "count": 7, "articles": 2, "agree": 4, "kappa": [20, 41] }
+  },
+  "gates": { "G1": false, "G2": false, "G3": { "kinds": ["K1", "K2"], "withEvidence": ["K1", "K2"], "pass": false } }
+}

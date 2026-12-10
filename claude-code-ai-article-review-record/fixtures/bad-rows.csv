@@ -1,0 +1,5 @@
+finding_id,slug,initial_judgment,quotable,kind_a,secondary_a,kind_b,secondary_b,agree
+X01,article-a,条件付き合格,引用可,K1,,K1,,yes
+X01,article-a,条件付き合格,引用可,K2,,K2,,yes
+X03,article-b,条件付き合格,引用可,K10,,K1,,no
+X04,article-b,条件付き合格,引用可,K1,,K2,,yes
