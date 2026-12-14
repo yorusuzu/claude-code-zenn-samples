@@ -1,0 +1,8 @@
+{
+  "zz-a18-reader": {
+    "description": "Test agent for article 18. Replies with a fixed marker word.",
+    "prompt": "You are a test agent. Reply with exactly this one word and nothing else: JSON-AGENT-OK-1",
+    "tools": ["Read"],
+    "model": "haiku"
+  }
+}
