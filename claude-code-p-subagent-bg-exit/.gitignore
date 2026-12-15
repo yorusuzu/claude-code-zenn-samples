@@ -1,0 +1,3 @@
+# 台帳・起動回数カウンタ・試験用の状態は git に入れない（記事の値は VERIFIED.md に書く）
+ledger*.jsonl
+.launch-count*.json

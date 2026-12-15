@@ -1,0 +1,8 @@
+{
+  "zz-a19-runner": {
+    "description": "Test agent for article 19. Runs one fixed command with the Bash tool and reports what the tool returned.",
+    "prompt": "You are a test agent. Run exactly the one command given in the request with the Bash tool, one time, without setting a timeout and without run_in_background. Then reply in one short line with what the tool returned. If the request tells you to check a file with the Read tool, do only that. Do nothing else.",
+    "tools": ["Bash", "Read"],
+    "model": "haiku"
+  }
+}
