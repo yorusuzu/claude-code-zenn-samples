@@ -16,6 +16,7 @@ Zenn の記事で紹介している、Claude Code のサブエージェント運
 | [`claude-code-ai-article-review-record/`](claude-code-ai-article-review-record/) | レビューの指摘を種類別に数え、2 人の分類の一致率と Cohen の κ を出す集計スクリプトと、固定した分類規則（`RULES.md`）、自己テスト（依存なし） | [AI に書かせた記事 20 本の公開前レビュー記録: 必須の指摘を種類別に数えてチェック表にした（1 リポジトリの記録）](https://zenn.dev/yorusuzu/articles/claude-code-ai-article-review-record) |
 | [`claude-code-agents-flag-json/`](claude-code-agents-flag-json/) | `claude --agents` の JSON で渡したサブエージェントを `claude -p` で呼べるか、同名の `.claude/agents/` との優先、`tools`・`disallowedTools`、PowerShell 5.1 と Git Bash の引用符を測る実行器と、偽の `claude` を使う自己検査、測定に使った定義（依存なし） | [claude --agents が PowerShell 5.1 で Invalid --agents configuration になる](https://zenn.dev/yorusuzu/articles/claude-code-agents-flag-json-subagent) |
 | [`claude-code-p-subagent-bg-exit/`](claude-code-p-subagent-bg-exit/) | サブエージェントの長いコマンドが前景のタイムアウトでバックグラウンドに移ったとき、`claude -p` が終了コード 0 で完了前に終わるかを、`BASH_DEFAULT_TIMEOUT_MS` を縮めて測る実行器と、偽の `claude` を使う自己検査、測定に使った定義（依存なし） | [claude -p が終了コード 0 で先に終わった: サブエージェントの背景コマンドを縮小再現（2.1.326）](https://zenn.dev/yorusuzu/articles/claude-code-p-subagent-background-exit-code) |
+| [`claude-code-p-usage-subagent/`](claude-code-p-usage-subagent/) | `claude -p` の `result` の `usage`・`modelUsage`・`total_cost_usd` のうち、サブエージェントの分が入るのはどれかを、stream-json のメッセージごとの usage（`message.id` で重複を除く）と突き合わせる実行器と集計・分類のスクリプト、偽の `claude` を使う自己検査、測定に使った定義（依存なし） | [claude -p の usage はサブエージェントのトークンを数えなかった: modelUsage と突き合わせて実測（2.1.326）](https://zenn.dev/yorusuzu/articles/claude-code-p-usage-subagent-modelusage) |
 
 ## 動作確認の範囲
 
@@ -30,6 +31,7 @@ Zenn の記事で紹介している、Claude Code のサブエージェント運
 - `claude-code-ai-article-review-record/` は、Claude Code を起動しない Node.js のスクリプトです。Windows 11・Node.js v24.18.0 で、同フォルダの `selftest.mjs`（`fixtures/` を使う 72 項目）がすべて通ることを確認しています。元の記録（指摘の一覧と分類の CSV）を公開していないため、このフォルダには `VERIFIED.md` を置いていません。
 - `claude-code-agents-flag-json/` は、Windows 11 で Claude Code CLI 2.1.326 を 7 回起動した結果です（`--version`・`--help` を含む。モデルを呼んだのは 3 回、haiku）。どのケースも 1 回ずつで、別の版や条件で同じ結果になるとは限りません。測定の後に `sandbox.mjs` を 1 か所直しています（同フォルダの `VERIFIED.md`）。
 - `claude-code-p-subagent-bg-exit/` は、Windows 11 で Claude Code CLI 2.1.326 を 8 回起動した結果です（`--version` を含む。モデルを呼んだのは 7 回、haiku。1 回は依頼文の不備で無効）。3 秒のタイムアウトと 10 秒のコマンドに縮めた再現で、どのケースも 1 回ずつです。別の版・尺度・条件で同じ結果になるとは限りません。
+- `claude-code-p-usage-subagent/` は、Windows 11 で Claude Code CLI 2.1.326 を 7 回起動した結果です（`--version` を含む。モデルを呼んだのは 6 回、haiku）。どのケースも 1 回ずつです。`total_cost_usd`・`costUSD` はクライアント側の推定値で、Pro・Max の枠の消費や請求額は分かりません。別の版や条件で同じ結果になるとは限りません。
 
 ## AI の利用について
 
