@@ -1,0 +1,6 @@
+# 台帳・起動回数カウンタ・試験用の状態は git に入れない（記事の値は VERIFIED.md に書く）
+ledger*.jsonl
+.launch-count*.json
+.selftest-tmp/
+# 印の hook をこのフォルダで動かしたときの書き先（通常は作られない）
+marks/
